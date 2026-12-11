@@ -1,0 +1,551 @@
+
+/* General Design */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f6f3fc;
+    color: #30264d;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+/* Header */
+
+header {
+    background-color: #514078;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+nav {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    background-color: #7960af;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin: 5px;
+    border-radius: 8px;
+    width: 140px;
+}
+
+nav a:hover {
+    background-color: #7960af;
+}
+
+nav .active {
+    background-color: #eee8f8;
+    color: #514078;
+}
+
+/* Main Content */
+
+main {
+    width: 90%;
+    margin: 30px auto;
+}
+
+/* Hero Section */
+
+.hero {
+    background-color: #e5def1;
+    padding: 45px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #514078;
+}
+
+.start-button {
+    display: inline-block;
+    background-color: #7960af;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.start-button:hover {
+    background-color: #514078;
+}
+
+/* Main Sections */
+
+.section {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.section h2 {
+    color: #514078;
+}
+
+/* Cards */
+
+.card-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.level-card {
+    width: 24%;
+    background-color: #7960af;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    text-align: center;
+}
+
+.level-card h2 {
+    color: white;
+    font-size: 32px;
+}
+
+.level-card:hover {
+    background-color: #514078;
+}
+
+.skill-card {
+    width: 24%;
+    background-color: white;
+    border: 1px solid #ded6ed;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 5px;
+}
+
+.skill-card h3 {
+    color: #7960af;
+}
+
+/* Level Heading */
+
+.level-heading {
+    background-color: #514078;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.level-heading h2 {
+    color: white;
+}
+
+/* Lesson Design */
+
+.lesson {
+    background-color: white;
+    border: 1px solid #ded6ed;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.lesson h3 {
+    color: #7960af;
+    margin-top: 25px;
+}
+
+.lesson-type {
+    color: #7960af;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.arabic {
+    text-align: right;
+    color: #665777;
+    font-size: 16px;
+}
+
+/* Alphabet */
+
+.alphabet {
+    background-color: #eee8f8;
+    color: #514078;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+th {
+    background-color: #7960af;
+    color: white;
+    padding: 12px;
+    border: 1px solid #ded6ed;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #ded6ed;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f0ebf8;
+}
+
+/* Vocabulary Cards */
+
+.word-card {
+    width: 24%;
+    background-color: #f0ebf8;
+    border: 1px solid #ded6ed;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 5px;
+    text-align: center;
+}
+
+.word-card h3 {
+    color: #514078;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+/* Grammar Rules */
+
+.rule {
+    background-color: #514078;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Practical Examples */
+
+.example {
+    background-color: #f6f3fc;
+    border-left: 5px solid #7960af;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.example h3 {
+    margin-top: 0;
+}
+
+/* Conversations */
+
+.conversation {
+    background-color: #eee8f8;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+/* Learning Tips */
+
+.tip {
+    background-color: #eee8f8;
+    border-left: 5px solid #7960af;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.tip h3 {
+    margin-top: 0;
+}
+
+
+
+/* Interactive Practice */
+
+.practice {
+    background-color: #f5f8f6;
+    border: 1px solid #ded6ed;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.practice h3 {
+    margin-top: 0;
+}
+
+button {
+    background-color: #7960af;  
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 18px;
+    margin: 5px;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #514078;
+}
+
+input[type="text"] {
+    padding: 12px;
+    border: 1px solid #b8cfc0;
+    border-radius: 6px;
+    font-size: 16px;
+    width: 60%;
+}
+
+input:focus {
+    background-color: #eee8f8;
+}
+
+label {
+    font-weight: bold;
+}
+
+/* Resources */
+
+.resource-link {
+    display: inline-block;
+    background-color: #7960af;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+}
+
+.resource-link:hover {
+    background-color: #514078;
+}
+
+/* Footer */
+
+footer {
+    background-color: #514078;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        width: 90%;
+    }
+
+    .card-row {
+        flex-direction: column;
+    }
+
+    .level-card, .skill-card, .word-card {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    .hero {
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .lesson {
+        padding: 15px;
+    }
+
+    input[type="text"] {
+        width: 100%;
+    }
+
+    th, td {
+        padding: 6px;
+        font-size: 13px;
+    }
+
+}
+
+/* German learning dashboard */
+.dashboard {color:#30264d;}
+.dash-layout {display:flex; justify-content:space-between; align-items:flex-start;}
+.dash-main {width:65%;}
+.dash-side {width:32%;}
+.dash-panel {background-color:#fff; border:1px solid #ded6ed; border-radius:10px; padding:20px; margin-bottom:18px;}
+.dash-panel h2 {color:#514078;}
+.level0 {border-left:5px solid #9674c6;}
+.level1 {border-left:5px solid #7960af;}
+.level2 {border-left:5px solid #b88a42;}
+.level3 {border-left:5px solid #8275b3;}
+.track {height:8px; background-color:#e5def1; border-radius:6px; margin:10px 0;}
+.fill {height:8px; width:0%; background-color:#7960af; border-radius:6px;}
+.closed {display:none;}
+.lesson-entry {border-top:1px solid #ded6ed; padding:8px 0;}
+.lesson-entry button {width:95%; text-align:left; background-color:#eee8f8; color:#514078;}
+.lesson-entry .lesson {padding:15px;}
+.dashboard .card-row {flex-direction:column;}
+.dashboard .word-card,.dashboard .skill-card {width:100%;}
+@media (max-width:768px) {.dash-layout {flex-direction:column;} .dash-main,.dash-side {width:100%;}}
+body {background-color:#f6f3fc;color:#30264d;}
+.dashboard {max-width:1100px;margin:auto;padding:24px;}
+.dash-panel,.lesson {background-color:#ffffff;color:#30264d;}
+.types {font-size:13px;color:#817493;}
+.tiles {display:flex;flex-wrap:wrap;justify-content:center;}
+.tile {width:180px;margin:8px;padding:16px;background-color:#ffffff;border:1px solid #ddd4eb;border-radius:8px;text-align:center;}
+.tile h3 {font-size:16px;}
+.tile button {width:100%;}
+.closed {display:none;}
+.lesson .rule,.lesson .example,.lesson .word-card,.lesson .conversation,.lesson table {color:#30264d;}
+nav {flex-wrap:wrap;}
+
+/* Readable dashboard and lesson colors */
+.dashboard, .dashboard h1, .dash-panel h2, .lesson h2, .lesson h3 {color:#30264d;}
+.types {color:#665777;}
+.lesson .arabic {color:#514078;}
+.lesson .lesson-type {color:#795caa;}
+.lesson .alphabet {background-color:#eee8f8;color:#514078;}
+.lesson .rule {background-color:#514078;color:white;}
+.lesson .example, .lesson .word-card, .lesson .conversation, .lesson .tip {color:#30264d;}
+.lesson .example h3, .lesson .word-card h3, .lesson .tip h3, .lesson .example .arabic, .lesson .conversation .arabic, .lesson .tip .arabic {color:#514078;}
+.lesson table {background-color:#f6f3fc;color:#30264d;}
+.track {height:12px;background-color:#ddd4eb;border:1px solid #817493;}
+.fill {height:10px;background-color:#9674c6;}
+.total-track {margin-bottom:25px;}
+.extra-learning {margin-top:25px;}
+
+.lesson-navigation {margin-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;}
+.lesson-navigation button {margin:5px;}
+
+/* Lavender learning layout */
+body {background-color:#e5d9ef;padding:20px;}
+.site-shell {display:flex;align-items:stretch;background-color:#f6f3fc;border:1px solid #d9cce8;border-radius:18px;max-width:1250px;margin:0 auto;}
+header {width:21%;background-color:#e8e4f3;color:#30264d;text-align:left;padding:24px 16px;border-radius:16px;}
+header h1 {font-size:23px;line-height:1.3;color:#30264d;}
+.side-label,.side-note {font-size:13px;color:#665777;margin-top:28px;}
+nav {display:flex;flex-direction:column;margin-top:8px;}
+nav a {width:100%;margin:4px 0;background-color:#e8e4f3;color:#514078;text-align:left;}
+nav a:hover,nav .active {background-color:#7960af;color:white;}
+main.dashboard {width:79%;margin:0;padding:28px;}
+.dashboard h1 {font-size:32px;margin-bottom:4px;}
+.intro {color:#665777;margin-top:0;margin-bottom:24px;}
+.dash-layout {align-items:flex-start;}
+.dash-side {width:39%;}
+.dash-main {width:58%;background-color:#eeebf7;border-radius:18px;padding:18px;}
+.dash-panel {background-color:#eeebf7;border:1px solid #ded6ed;border-radius:18px;padding:18px;}
+.dash-main .dash-panel {background-color:#e1d5ee;border:1px solid #cfc0e3;margin-bottom:12px;}
+.dash-main .level1 {background-color:#dcdaf1;}
+.dash-main .level2 {background-color:#ead7e9;}
+.dash-main .level3 {background-color:#ddd2ef;}
+.dash-panel h2,.dash-main h2 {font-size:19px;color:#30264d;margin-bottom:8px;}
+.types {color:#514078;font-size:13px;margin:5px 0;}
+.dash-panel p {margin:8px 0;}
+.progress-panel {text-align:center;}
+.progress-circle {width:126px;height:126px;border:8px solid #c5b4e0;border-radius:50%;background-color:#f8f5fc;margin:18px auto;padding:23px 0;}
+.progress-circle p {font-size:30px;color:#514078;margin:0;}
+.track {background-color:#d8cce9;border:1px solid #c9b9de;}
+.fill {background-color:#7960af;}
+.journey p {border-bottom:1px solid #ded6ed;padding:9px 0;color:#514078;font-size:14px;}
+button {background-color:#7960af;color:white;border-radius:10px;}
+button:hover {background-color:#514078;}
+.tile {background-color:#eee8f8;border:1px solid #d5c9e7;border-radius:16px;width:29%;margin:7px;padding:16px;}
+.tile h2 {font-size:26px;margin-bottom:0;}
+.tile h3 {color:#30264d;}
+.tile button {width:95%;margin:5px 0;}
+.lesson {background-color:white;border:1px solid #ded6ed;border-radius:16px;}
+.lesson h2,.lesson h3 {color:#30264d;}
+.lesson .arabic {color:#514078;}
+.lesson .rule {background-color:#514078;color:white;}
+@media (max-width:768px) {
+ body {padding:8px;}
+ .site-shell {flex-direction:column;}
+ header,main.dashboard {width:100%;padding:16px;}
+ nav {flex-direction:row;flex-wrap:wrap;}
+ nav a {width:30%;margin:3px;text-align:center;}
+ .side-note {display:none;}
+ .dash-side,.dash-main {width:100%;}
+ .tile {width:44%;padding:10px;}
+ .dashboard h1 {font-size:25px;}
+}
+
+/* Learning resources */
+.resources .resource-item {background-color:#ffffff;border:1px solid #ded6ed;border-radius:10px;padding:10px;margin:8px 0;}
+.resources a {color:#514078;font-weight:bold;font-size:14px;}
+.resources a:hover {color:#7960af;}
+.resources .resource-item p {font-size:12px;color:#665777;margin:5px 0;}
+
+/* Language information and learning goals */
+.stat-row {display:flex;justify-content:space-between;text-align:center;}
+.stat-row div {width:46%;background-color:white;border:1px solid #ded6ed;padding:8px;}
+.stat-row h3 {color:#514078;font-size:24px;margin:5px;}
+.language-info p,.goal-item p {font-size:14px;color:#514078;}
+.dash-main .learning-goals {background-color:#eeebf7;}
+.goal-item {background-color:white;border:1px solid #ded6ed;padding:10px;margin:8px 0;}
+.goal-item h3 {font-size:15px;color:#514078;margin:5px 0;}
+
+.dash-main .learning-tools {background-color:#eeebf7;color:#30264d;}
+.learning-tools input {width:90%;padding:10px;margin:8px 0;border:1px solid #ded6ed;}
+.learning-tools .resource-item {background-color:white;padding:10px;margin:8px 0;}
+.learning-tools button:disabled {background-color:#b8accb;color:#30264d;}
+
+/* Culture page */
+.side-label a {color:#514078;font-weight:bold;}
+.side-label a:hover {color:#7960af;}
+.culture-grid {display:flex;flex-wrap:wrap;justify-content:space-between;}
+.culture-card {width:48%;margin:10px 0;background-color:#eeebf7;}
+.culture-card h3 {font-size:15px;color:#514078;margin-bottom:4px;}
+.culture-card p {font-size:14px;color:#30264d;}
+.culture-link {display:inline-block;background-color:#7960af;color:white;padding:10px;margin-top:10px;}
+.culture-link:hover {background-color:#514078;color:white;}
+@media (max-width:768px) {.culture-card {width:100%;}}
+
+.country-nav { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:20px; }
+.country-section { margin-bottom:20px; }
+.country-photo { width:100%; max-width:800px; height:auto; display:block; margin-bottom:12px; }
+
+.top-heading {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;}
+.top-search {padding:10px;}
+button:disabled {opacity:0.55;cursor:default;}
+
+.side-label button.culture-unselected {background-color:transparent;color:#514078;}
+.side-label button.culture-unselected:hover,.side-label button.culture-selected {background-color:#7960af;color:white;}
+.top-search {display:flex;align-items:center;gap:6px;background-color:white;border:1px solid #c9b9e3;border-radius:30px;padding:5px;margin:8px 0;}
+.top-search input {border:none;background-color:transparent;padding:9px 12px;border-radius:25px;width:160px;color:#30264d;}
+.top-search button {border-radius:25px;margin:0;padding:9px 16px;}
