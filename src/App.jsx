@@ -32,7 +32,15 @@ function App(){
  function openLesson(i){if(i<0 || i>=total || i>completed)return;for(let j=0;j<4;j++){if(i>=start(j)&&i<start(j)+data.sizes[j])setLevel(j);}setLesson(i);setPage('lesson');}
  function finish(next){if(lesson===completed){setProgress(previous=>previous.map((n,i)=>i===language?n+1:n));}if(next && lesson+1<total){let id=lesson+1;setLesson(id);for(let j=0;j<4;j++){if(id>=start(j)&&id<start(j)+data.sizes[j])setLevel(j);}}else{setPage('board');}}
  const results=searchLessons(data.titles,query);
- return <div className="site-shell"><Sidebar language={language} page={page} onLanguage={chooseLanguage} onCultures={()=>setPage('cultures')}/><main className="dashboard">
+ return <>
+ <header className="learnify-header">
+  <div className="learnify-brand">Learnify</div>
+  <nav className="learnify-nav">
+   <button className="learning-active" onClick={()=>setPage('home')}>Learning</button>
+   <span>Practice</span><span>Review</span><span>Quizzes</span><span>My Progress</span>
+  </nav>
+ </header>
+ <div className="site-shell"><Sidebar language={language} page={page} onLanguage={chooseLanguage} onCultures={()=>setPage('cultures')}/><main className="dashboard">
  {page==='home' && <><div className="top-heading"><h1>{data.name} Learning Dashboard</h1><div className="top-search"><input id="lessonSearch" aria-label="Search lessons" value={searchText} placeholder="Search lessons..." onChange={event=>changeSearch(event.target.value)} onKeyDown={event=>{if(event.key==='Enter')runSearch();}}/><button onClick={runSearch}>Search</button></div></div><p className="intro">Your language learning journey</p>
  {query.trim()!=='' && <section className="dash-panel"><p>{results.length} lessons found</p>{data.titles.map((title,i)=>results.indexOf(title)!==-1 && <div className="resource-item" key={i}><p>{title} — {status(i)}</p><button disabled={i>completed} onClick={()=>openLesson(i)}>Open Lesson</button></div>)}</section>}
  <div className="dash-layout"><div className="dash-side"><section className="dash-panel progress-panel"><h2>Level Progress</h2><div className="progress-circle"><p>{Math.round(completed*100/total)}%</p></div><Progress completed={completed} total={total}/></section><LanguageInfo language={language}/></div><div className="dash-main"><section className="dash-panel learning-tools"><h2>Continue Learning</h2><p>{completed<total?data.titles[completed]:'All lessons completed!'}</p><button disabled={completed===total} onClick={()=>openLesson(completed)}>Continue Lesson</button></section><h2>Your Levels</h2>{levels.map((name,j)=><section key={j} className={'dash-panel level'+j}><h2>{name}</h2><p className="types">{types[j]}</p><Progress completed={levelCount(j)} total={data.sizes[j]}/><button onClick={()=>{setLevel(j);setPage('board');}}>View Lessons</button></section>)}<LearningGoals language={language}/></div></div></>}
@@ -40,6 +48,8 @@ function App(){
  {page==='lesson' && <div className="lesson"><button onClick={()=>setPage('board')}>Back to lessons</button><LessonContent language={language} lesson={lesson}/><div className="lesson-navigation"><button disabled={lesson===0} onClick={()=>openLesson(lesson-1)}>Previous Lesson</button><button onClick={()=>finish(false)}>Mark as Completed</button><button onClick={()=>finish(true)}>Complete &amp; Next</button></div></div>}
  {page==='cultures' && <><h1>Explore Languages &amp; Cultures</h1><p className="intro">Choose a country to discover its heritage, traditions and food.</p><div className="culture-grid">{countries.map((country,i)=><section key={i} className="dash-panel culture-card"><h2>{codes[i]} · {country}</h2><p>Capital: {capitals[i]}</p><button className="culture-link" onClick={()=>chooseCountry(i)}>Discover {country}</button></section>)}</div></>}
  {page==='country' && <><button onClick={()=>setPage('cultures')}>Back to Languages</button><div className="country-nav">{countries.map((country,i)=><button key={i} className="culture-link" onClick={()=>chooseCountry(i)}>{codes[i]} · {country}</button>)}</div><CountryContent language={language}/><button className="culture-link" onClick={()=>chooseLanguage(language)}>Learn {data.name}</button></>}
- </main></div>;
+ </main></div>
+ <footer className="learnify-footer">Learnify — Learn Without Borders.</footer>
+ </>;
 }
 export default App;
